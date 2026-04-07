@@ -1,0 +1,9 @@
+{
+  "dictionaryPath": "/app.v1.js",
+  "targetPath": "/app.v2.js",
+  "dictionaryId": "app-v1-demo",
+  "dictionaryHashBase64": "g+t5aQrCbRMZybLXNpqVErrRodxfLkKQ0j+lYAIBm+s=",
+  "dictionaryHashHeader": ":g+t5aQrCbRMZybLXNpqVErrRodxfLkKQ0j+lYAIBm+s=:",
+  "generatedEncoding": "dcb",
+  "generatedFile": "generated/app.v2.js.dcb"
+}

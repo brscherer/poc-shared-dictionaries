@@ -1,0 +1,10 @@
+{
+  "name": "poc-shared-dictionaries",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Small local proof of concept for Compression Dictionary Transport.",
+  "scripts": {
+    "build": "sh scripts/build-dictionary-assets.sh",
+    "start": "node server.js"
+  }
+}
